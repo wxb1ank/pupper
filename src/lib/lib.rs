@@ -69,7 +69,7 @@
 #![deny(missing_docs)]
 
 // TODO: Remove these after stabilization.
-#![feature(const_evaluatable_checked, const_generics)]
+#![feature(generic_const_exprs, adt_const_params)]
 
 mod header;
 
