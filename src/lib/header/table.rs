@@ -5,7 +5,7 @@ use crate::FixedSize;
 #[derive(Clone, Default)]
 pub struct Table<T>(pub Vec<T>);
 
-impl<'a, T: FixedSize + TryFrom<&'a [u8; T::SIZE]>> TryFrom<&'a [u8]> for Table<T>
+impl<'a, T: FixedSize + TryFrom<&'a [u8; T::SIZE]> + 'a> TryFrom<&'a [u8]> for Table<T>
 where
     [(); T::SIZE]: Sized,
 {
